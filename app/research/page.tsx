@@ -127,7 +127,8 @@ const PAPERS: Paper[] = [
 ];
 
 export default function ResearchPage() {
-  const articles = getAllArticleMeta();
+  const researchCategories = new Set(["Foundations", "Populations", "Solutions", "Research and service data"]);
+  const articles = getAllArticleMeta().filter((article) => researchCategories.has(article.category));
 
   return (
     <RailedLayout>

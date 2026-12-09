@@ -17,6 +17,7 @@ export interface ArticleMeta {
 
 export interface Article extends ArticleMeta {
   html: string;
+  relatedSlugs: string[];
 }
 
 export function getArticleSlugs(): string[] {
@@ -51,6 +52,7 @@ export async function getArticle(slug: string): Promise<Article> {
     category: String(data.category ?? "General"),
     readMinutes: Math.max(1, Math.round(words / 220)),
     html: processed.toString(),
+    relatedSlugs: Array.isArray(data.related) ? data.related.map(String) : [],
   };
 }
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getAllShelters } from "@/lib/shelters";
-import { getAllArticleMeta } from "@/lib/articles";
+import { getArticleMeta } from "@/lib/articles";
 import { RailedLayout } from "@/components/RailedLayout";
 
 export const metadata = {
@@ -11,9 +11,18 @@ export const metadata = {
   openGraph: { url: "https://www.homelesshelp.net/" },
 };
 
+const featuredGuides = [
+  "confirming-a-shelter-bed-before-you-travel",
+  "if-you-become-homeless",
+  "daily-survival-guide",
+  "causes-of-homelessness",
+  "what-actually-works",
+  "how-to-choose-a-first-shelter-volunteer-shift",
+];
+
 export default function LandingPage() {
   const shelterCount = getAllShelters().length;
-  const articles = getAllArticleMeta();
+  const articles = featuredGuides.map(getArticleMeta);
   const cities = Array.from(new Set(getAllShelters().map((s) => `${s.city}, ${s.region}`))).length;
 
   return (
@@ -128,7 +137,7 @@ export default function LandingPage() {
             <Link href="/learn" className="text-sm text-brand hover:underline">All articles →</Link>
           </div>
           <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {articles.slice(0, 6).map((a) => (
+            {articles.map((a) => (
               <Link
                 key={a.slug}
                 href={`/learn/${a.slug}`}
