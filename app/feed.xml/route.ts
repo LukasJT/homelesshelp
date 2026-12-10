@@ -1,4 +1,4 @@
-import { getAllArticleMeta, getArticle } from "@/lib/articles";
+import { getAllArticleMeta } from "@/lib/articles";
 
 const BASE = "https://www.homelesshelp.net";
 
@@ -15,11 +15,9 @@ export async function GET() {
   const articles = getAllArticleMeta();
   const now = new Date().toUTCString();
 
-  const items = await Promise.all(
-    articles.map(async (meta) => {
-      const article = await getArticle(meta.slug);
-      const url = `${BASE}/learn/${meta.slug}`;
-      return `
+  const items = articles.map((article) => {
+    const url = `${BASE}/learn/${article.slug}`;
+    return `
     <item>
       <title>${escape(article.title)}</title>
       <link>${url}</link>
@@ -28,8 +26,7 @@ export async function GET() {
       <category>${escape(article.category)}</category>
       <pubDate>${now}</pubDate>
     </item>`;
-    }),
-  );
+  });
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
