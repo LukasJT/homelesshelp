@@ -2,7 +2,7 @@
 title: "Confirming a shelter bed before you travel"
 summary: "Ask if intake is walk-in, reservation-only or referral-only."
 category: "Shelter and intake"
-related: ["confirming-an-accessible-shelter-bed", "what-to-ask-when-a-shelter-is-full", "finding-shelter-after-intake-closes"]
+related: ["confirming-an-accessible-shelter-bed", "what-to-ask-when-a-shelter-is-full", "finding-shelter-after-intake-closes", "reserving-shelter-by-referral-vs-walk-in"]
 ---
 
 Confirm the intake entrance and the last admission time. These can differ from the main address and office hours. Ask whether the bed is being held for you or whether the worker is giving you a place to try. If it is being held, write down the name or reference you should give at the desk and who to call if your ride is delayed.

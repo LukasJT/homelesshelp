@@ -2,7 +2,7 @@
 title: "Arranging a safe discharge destination from a hospital"
 summary: "Tell the hospital team early if you have no place to recover and explain any stairs, equipment or follow-up needs."
 category: "Health access and weather"
-related: ["asking-about-medical-respite-after-a-hospital-stay", "keeping-health-appointments-separate-from-public-paperwork", "getting-prescriptions-refilled-after-a-move"]
+related: ["asking-about-medical-respite-after-a-hospital-stay", "keeping-health-appointments-separate-from-public-paperwork", "getting-prescriptions-refilled-after-a-move", "hospital-discharge-referral-transport-handoff"]
 ---
 
 Ask for a discharge planner or social worker.

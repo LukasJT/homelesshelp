@@ -2,7 +2,7 @@
 title: "What to ask before your first food pantry visit"
 summary: "Check appointments, service area and any proof the pantry needs."
 category: "Food and daily needs"
-related: ["visiting-a-food-pantry-when-you-have-a-food-allergy", "getting-food-when-you-have-no-kitchen", "finding-pet-food-during-housing-instability"]
+related: ["visiting-a-food-pantry-when-you-have-a-food-allergy", "getting-food-when-you-have-no-kitchen", "finding-pet-food-during-housing-instability", "pantry-eligibility-when-staying-with-friends"]
 ---
 
 Tell staff if you cannot carry a full box or cook what they usually distribute.

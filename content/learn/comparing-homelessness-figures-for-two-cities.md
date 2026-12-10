@@ -2,7 +2,7 @@
 title: "Comparing homelessness figures for two cities"
 summary: "Put geography, population base, date and count method side by side before comparing totals."
 category: "Research and service data"
-related: ["reading-a-chart-about-chronic-homelessness", "why-an-increase-in-reported-homelessness-needs-context", "what-hidden-homelessness-means-in-published-research"]
+related: ["reading-a-chart-about-chronic-homelessness", "why-an-increase-in-reported-homelessness-needs-context", "what-hidden-homelessness-means-in-published-research", "how-to-check-a-homelessness-per-capita-rate"]
 ---
 
 Check whether municipal limits and the service region are different.

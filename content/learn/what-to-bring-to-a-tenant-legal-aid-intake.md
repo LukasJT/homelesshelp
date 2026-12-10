@@ -2,7 +2,7 @@
 title: "What to bring to a tenant legal-aid intake"
 summary: "Organize the lease, notices, messages and payment records by date."
 category: "Rent and housing stability"
-related: ["how-to-check-a-tenant-screening-error", "finding-tenant-advice-before-moving-out", "planning-a-move-when-a-lease-is-ending"]
+related: ["how-to-check-a-tenant-screening-error", "finding-tenant-advice-before-moving-out", "planning-a-move-when-a-lease-is-ending", "rental-housing-hearing-day-checklist"]
 ---
 
 Note an upcoming hearing or deadline when you first contact the office.

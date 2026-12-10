@@ -2,7 +2,7 @@
 title: "Reading a shelter occupancy report"
 summary: "Identify whether the figure is a rate, a bed-night count or a count of people."
 category: "Research and service data"
-related: ["how-to-read-a-report-on-returns-to-homelessness", "reading-a-chart-about-chronic-homelessness", "what-sheltered-and-unsheltered-mean-in-a-local-report"]
+related: ["how-to-read-a-report-on-returns-to-homelessness", "reading-a-chart-about-chronic-homelessness", "what-sheltered-and-unsheltered-mean-in-a-local-report", "bed-night-calculation-explained"]
 ---
 
 Check whether overflow and unavailable capacity are included in the denominator.

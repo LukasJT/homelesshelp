@@ -2,7 +2,7 @@
 title: "Using a housing voucher to look for a rental"
 summary: "Contact the housing agency for the search area, approval steps and current deadline."
 category: "Housing applications"
-related: ["asking-for-a-housing-application-accommodation", "how-to-avoid-paying-for-a-fake-rental-application", "explaining-a-gap-in-rental-history"]
+related: ["asking-for-a-housing-application-accommodation", "how-to-avoid-paying-for-a-fake-rental-application", "explaining-a-gap-in-rental-history", "us-voucher-portability-moving-between-areas"]
 ---
 
 Ask what landlord information and inspections are needed before signing or paying.

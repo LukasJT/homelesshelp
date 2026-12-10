@@ -2,7 +2,7 @@
 title: "Keeping track of multiple housing waitlists"
 summary: "Keep a separate reference, contact method and renewal date for every list."
 category: "Housing applications"
-related: ["what-to-ask-while-waiting-for-a-housing-referral", "what-to-do-when-you-miss-a-housing-offer-call", "what-to-bring-to-a-housing-assessment"]
+related: ["what-to-ask-while-waiting-for-a-housing-referral", "what-to-do-when-you-miss-a-housing-offer-call", "what-to-bring-to-a-housing-assessment", "subsidized-housing-waitlist-preference-verify"]
 ---
 
 Ask each agency whether an address update must be filed separately.

@@ -2,7 +2,7 @@
 title: "School enrolment while staying somewhere temporary"
 summary: "Contact the school or district before the next school day and explain which records or address information you can provide."
 category: "Families and school"
-related: ["getting-school-transportation-from-a-temporary-address", "keeping-school-forms-private-while-using-a-temporary-address", "who-to-tell-at-school-after-losing-housing"]
+related: ["getting-school-transportation-from-a-temporary-address", "keeping-school-forms-private-while-using-a-temporary-address", "who-to-tell-at-school-after-losing-housing", "us-school-enrolment-delay-missing-documents"]
 ---
 
 In the US, ask for the homeless education liaison.

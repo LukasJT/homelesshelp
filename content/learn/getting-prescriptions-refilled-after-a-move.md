@@ -2,7 +2,7 @@
 title: "Getting prescriptions refilled after a move"
 summary: "Call the pharmacy or prescriber before you run out, and give the medication name and where you can collect it."
 category: "Health access and weather"
-related: ["preparing-for-a-clinic-appointment-without-a-file-of-records", "arranging-a-safe-discharge-destination-from-a-hospital", "finding-a-clinic-when-your-housing-is-unstable"]
+related: ["preparing-for-a-clinic-appointment-without-a-file-of-records", "arranging-a-safe-discharge-destination-from-a-hospital", "finding-a-clinic-when-your-housing-is-unstable", "when-a-pharmacy-cannot-transfer-your-prescription"]
 ---
 
 Ask them to clarify whether a new order or transfer is needed.

@@ -2,7 +2,7 @@
 title: "Choosing between two shelters tonight"
 summary: "Compare last admission times with actual travel time and check any essential feature for your household."
 category: "Shelter and intake"
-related: ["returning-to-a-shelter-after-leaving-early", "overnight-shelter-versus-daytime-drop-in", "asking-about-shelter-placement-and-gender-identity"]
+related: ["returning-to-a-shelter-after-leaving-early", "overnight-shelter-versus-daytime-drop-in", "asking-about-shelter-placement-and-gender-identity", "shelter-motel-voucher-confirming-the-reservation"]
 ---
 
 Record both intake entrances on paper.

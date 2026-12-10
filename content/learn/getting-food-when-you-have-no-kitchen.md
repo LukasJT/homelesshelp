@@ -2,7 +2,7 @@
 title: "Getting food when you have no kitchen"
 summary: "Describe what you can actually use, such as tear-open packages or food you can prepare with hot water."
 category: "Food and daily needs"
-related: ["visiting-a-food-pantry-when-you-have-a-food-allergy", "what-to-ask-before-your-first-food-pantry-visit", "finding-pet-food-during-housing-instability"]
+related: ["visiting-a-food-pantry-when-you-have-a-food-allergy", "what-to-ask-before-your-first-food-pantry-visit", "finding-pet-food-during-housing-instability", "weekly-food-plan-with-limited-storage"]
 ---
 
 Ask for amounts you can carry and use promptly.

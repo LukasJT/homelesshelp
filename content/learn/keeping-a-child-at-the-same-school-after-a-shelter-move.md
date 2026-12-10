@@ -2,7 +2,7 @@
 title: "Keeping a child at the same school after a shelter move"
 summary: "Give the school the anticipated move date and ask what continuity and transportation options apply."
 category: "Families and school"
-related: ["helping-a-child-keep-receiving-school-supports-after-a-move", "who-to-tell-at-school-after-losing-housing", "getting-a-school-meal-after-a-housing-move"]
+related: ["helping-a-child-keep-receiving-school-supports-after-a-move", "who-to-tell-at-school-after-losing-housing", "getting-a-school-meal-after-a-housing-move", "us-school-origin-vs-local-enrollment"]
 ---
 
 Find out when a ride or pass would begin.

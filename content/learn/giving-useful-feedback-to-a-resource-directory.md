@@ -2,7 +2,7 @@
 title: "Giving useful feedback to a resource directory"
 summary: "Identify the listing, the date checked and exactly what appears out of date."
 category: "Volunteering and giving"
-related: ["preparing-for-your-first-volunteer-meet-and-greet", "organizing-a-one-time-work-party-that-helps-a-service", "helping-someone-make-a-call-to-housing-intake"]
+related: ["preparing-for-your-first-volunteer-meet-and-greet", "organizing-a-one-time-work-party-that-helps-a-service", "helping-someone-make-a-call-to-housing-intake", "verifying-service-directory-holiday-hours"]
 ---
 
 Link the provider's own update or give a public contact that can confirm it.

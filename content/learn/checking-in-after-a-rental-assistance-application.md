@@ -2,7 +2,7 @@
 title: "Checking in after a rental assistance application"
 summary: "Use the case reference and ask whether the file is incomplete, under review or approved."
 category: "Rent and housing stability"
-related: ["preserving-a-rental-record-after-you-move-out", "preparing-for-a-rent-assistance-appointment", "preparing-for-a-meeting-about-rent-arrears"]
+related: ["preserving-a-rental-record-after-you-move-out", "preparing-for-a-rent-assistance-appointment", "preparing-for-a-meeting-about-rent-arrears", "rent-payment-third-party-assistance-timing"]
 ---
 
 Check whether the payment recipient must also provide records.

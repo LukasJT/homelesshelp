@@ -2,7 +2,7 @@
 title: "What to ask before organizing a shelter donation drive"
 summary: "Get a current written list, accepted sizes and quantities, and a drop-off appointment."
 category: "Volunteering and giving"
-related: ["how-to-choose-a-first-shelter-volunteer-shift", "running-a-sock-drive-for-a-service-provider", "choosing-between-cash-and-an-in-kind-donation"]
+related: ["how-to-choose-a-first-shelter-volunteer-shift", "running-a-sock-drive-for-a-service-provider", "choosing-between-cash-and-an-in-kind-donation", "donation-drive-scheduling-arrival-spreadsheet"]
 ---
 
 Ask what will happen if donations exceed storage or include unwanted items.
